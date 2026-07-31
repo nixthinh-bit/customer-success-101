@@ -14,10 +14,6 @@
 
 ## Đây là gì
 
-**Customer Success 101** là một bản tham chiếu để dùng trong công việc, không phải một khóa học nhập môn. Đây là phần tổng hợp những kiến thức, kinh nghiệm và những gì tôi đã học được về Customer Success qua nhiều năm làm việc với khách hàng từ SMB đến Enterprise — viết ra để một CSM có thể đọc trọn vẹn một lần nhằm nắm khung tư duy, rồi quay lại từng trang khi gặp thuật ngữ cụ thể trong cuộc họp hay tài liệu.
-
-Mỗi thuật ngữ được trình bày với định nghĩa, ý nghĩa thực tiễn và ví dụ cụ thể, thay vì chỉ một dòng giải nghĩa.
-
 > Chào mọi người! Mình chuẩn bị tài liệu này với mong muốn mọi người có một trải nghiệm tự học và khám phá thật thoải mái. Tài liệu bao gồm những kiến thức nền cần có, các giai đoạn trong Customer Success, những kiến thức quan trọng, và lộ trình nghề nghiệp trong lĩnh vực này.
 >
 > Hãy giữ tài liệu này như một cẩm nang để quay lại bất cứ khi nào có thắc mắc hoặc gặp khó khăn.

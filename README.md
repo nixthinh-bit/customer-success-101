@@ -14,10 +14,6 @@
 
 ## What it is
 
-**Customer Success 101** is a working reference, not a crash course. It's a compilation of the concepts, metrics, and vocabulary I've picked up over years working Customer Success across SMB to Enterprise accounts — written so a CSM can read it once end to end to build the mental model, then come back to a specific page when a term surfaces in a meeting or a document.
-
-Each term is presented with a definition, its practical significance, and a worked example — not a one-line glossary entry.
-
 > Hello everyone! I prepared this material hoping you'll have an enjoyable time self-studying and exploring. It covers the necessary prerequisites, the stages of customer success, important knowledge, and the career path in this field.
 >
 > Please keep this as a guide you can refer back to whenever you have questions or run into difficulties.
