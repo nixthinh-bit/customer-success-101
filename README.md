@@ -18,6 +18,12 @@
 
 Each term is presented with a definition, its practical significance, and a worked example — not a one-line glossary entry.
 
+> Hello everyone! I prepared this material hoping you'll have an enjoyable time self-studying and exploring. It covers the necessary prerequisites, the stages of customer success, important knowledge, and the career path in this field.
+>
+> Please keep this as a guide you can refer back to whenever you have questions or run into difficulties.
+>
+> Thank you, everyone.
+
 The material is organized into five parts:
 
 1. **The commercial logic** behind why the Customer Success function exists
@@ -34,17 +40,7 @@ The material is organized into five parts:
   <img src="./assets/grr-nrr.png" alt="GRR vs NRR — two retention ratios, one retention story" width="800">
 </p>
 
-## Repository contents
-
-| File | What it is |
-|------|-----------|
-| [`guidebook-en.md`](./guidebook-en.md) | The full guide, in **English** — structured as slide-formatted markdown |
-| [`guidebook-vi.md`](./guidebook-vi.md) | The full guide, in **Vietnamese** |
-| [`assets/`](./assets) | Cover and sample pages from the guide |
-
 ## Read the full ebook
-
-The guide above is also laid out as a PDF ebook:
 
 📖 **[Customer Success 101 — full ebook (PDF)](https://drive.google.com/file/d/1VQcHgpD885MzkQezV0Jw9tL-7JMyH1le/view?usp=sharing)**
 
@@ -58,6 +54,6 @@ This work is licensed under [CC BY 4.0](./LICENSE) — share and adapt freely, w
 
 ## About
 
-Written by **Thinh Le**, Customer Success Manager, Enterprise SaaS.
+Written by **Thinh Le**, your CSM Business Partner.
 
 📫 [LinkedIn](https://www.linkedin.com/in/thinhlk41/) · More at [github.com/nixthinh-bit](https://github.com/nixthinh-bit)

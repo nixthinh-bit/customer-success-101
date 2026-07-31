@@ -18,6 +18,12 @@
 
 Mỗi thuật ngữ được trình bày với định nghĩa, ý nghĩa thực tiễn và ví dụ cụ thể, thay vì chỉ một dòng giải nghĩa.
 
+> Chào mọi người! Mình chuẩn bị tài liệu này với mong muốn mọi người có một trải nghiệm tự học và khám phá thật thoải mái. Tài liệu bao gồm những kiến thức nền cần có, các giai đoạn trong Customer Success, những kiến thức quan trọng, và lộ trình nghề nghiệp trong lĩnh vực này.
+>
+> Hãy giữ tài liệu này như một cẩm nang để quay lại bất cứ khi nào có thắc mắc hoặc gặp khó khăn.
+>
+> Cảm ơn mọi người.
+
 Nội dung được chia thành năm phần:
 
 1. **Logic kinh doanh** phía sau sự tồn tại của chức năng Customer Success
@@ -34,17 +40,7 @@ Nội dung được chia thành năm phần:
   <img src="./assets/grr-nrr.png" alt="GRR vs NRR — hai tỉ lệ, một câu chuyện về retention" width="800">
 </p>
 
-## Nội dung repo
-
-| File | Nội dung |
-|------|-----------|
-| [`guidebook-en.md`](./guidebook-en.md) | Cẩm nang đầy đủ, **tiếng Anh** — định dạng markdown theo từng slide |
-| [`guidebook-vi.md`](./guidebook-vi.md) | Cẩm nang đầy đủ, **tiếng Việt** |
-| [`assets/`](./assets) | Ảnh bìa và một số trang mẫu trong cẩm nang |
-
 ## Xem trọn bộ ebook
-
-Nội dung cẩm nang ở trên cũng được trình bày dưới dạng ebook PDF:
 
 📖 **[Customer Success 101 — full ebook (PDF)](https://drive.google.com/file/d/1VQcHgpD885MzkQezV0Jw9tL-7JMyH1le/view?usp=sharing)**
 
@@ -58,6 +54,6 @@ Tài liệu này được cấp phép theo [CC BY 4.0](./LICENSE) — được t
 
 ## Về tác giả
 
-Viết bởi **Thinh Le**, Customer Success Manager, Enterprise SaaS.
+Viết bởi **Thinh Le** — CSM Business Partner của bạn.
 
 📫 [LinkedIn](https://www.linkedin.com/in/thinhlk41/) · Thêm tại [github.com/nixthinh-bit](https://github.com/nixthinh-bit)
