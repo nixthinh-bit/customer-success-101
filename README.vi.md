@@ -38,7 +38,7 @@ Nội dung được chia thành năm phần:
 
 ## Xem trọn bộ ebook
 
-📖 **[Customer Success 101 — full ebook (PDF)](https://drive.google.com/file/d/1VQcHgpD885MzkQezV0Jw9tL-7JMyH1le/view?usp=sharing)**
+📖 **[Customer Success 101 — full ebook (PDF)](https://drive.google.com/file/d/1L3w9yzpSMud9LM2q67PHiDWH_hfuJZta/view?usp=sharing)**
 
 ## Dành cho ai
 
